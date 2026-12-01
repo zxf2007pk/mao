@@ -71,7 +71,8 @@ var index_config_default = {
     url: "http://666.666291.xyz"
   },
   wogg: {
-    url: ""
+    url: "",
+    urls: ["https://www.wogg.net"]
   },
   leijing: {
     url: ""
@@ -137,6 +138,16 @@ var index_config_default = {
         "enable": true
       },
       {
+        "key": "nodejs_kuaiying",
+        "name": "🔰快映丨网盘",
+        "enable": true
+      },
+      {
+        "key": "nodejs_huajuan",
+        "name": "🔰花卷丨网盘",
+        "enable": true
+      },
+      {
         "key": "nodejs_exiao",
         "name": "🔰贰筱丨网盘",
         "enable": true
@@ -154,6 +165,11 @@ var index_config_default = {
       {
         "key": "nodejs_zn4k",
         "name": "🔰指南丨网盘",
+        "enable": true
+      },
+      {
+        "key": "nodejs_yidong",
+        "name": "🔰移动丨网盘",
         "enable": true
       },
       {
@@ -227,23 +243,103 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_huayi",
-        "name": "🔰华谊丨影视",
+        "key": "nodejs_wwe",
+        "name": "🔰摔跤丨影视",
         "enable": true
       },
       {
-        "key": "nodejs_juzhi",
-        "name": "🔰橘汁丨影视",
+        "key": "nodejs_shaoerjiaoyu",
+        "name": "🔰少儿丨影视",
         "enable": true
       },
       {
-        "key": "nodejs_waibi",
-        "name": "🔰歪比丨影视",
+        "key": "nodejs_xiaoxueketang",
+        "name": "🔰小学丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_chuzhongketang",
+        "name": "🔰初中丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_gaozhongketang",
+        "name": "🔰高中丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_wangzhan234",
+        "name": "🔰聚合丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_ddys",
+        "name": "🔰多多丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_fenglin",
+        "name": "🔰枫林丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_fengye",
+        "name": "🔰枫叶丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_nangua",
+        "name": "🔰南瓜丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_guazi",
+        "name": "🔰瓜子丨影视",
         "enable": true
       },
       {
         "key": "nodejs_keke",
         "name": "🔰可可丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_duboku",
+        "name": "🔰独播丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_qiwei",
+        "name": "🔰七味丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_jisuzhuiju",
+        "name": "🔰极速丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_jieyingshi",
+        "name": "🔰神界丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_jinpai",
+        "name": "🔰金牌丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_jianpian",
+        "name": "🔰剑锋丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_gulu",
+        "name": "🔰咕噜丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_waibi",
+        "name": "🔰歪比丨影视",
         "enable": true
       },
       {
@@ -262,13 +358,8 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_qilin",
-        "name": "🔰麒麟丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_renren",
-        "name": "🔰人人丨影视",
+        "key": "nodejs_tianqi",
+        "name": "🔰天绮丨影视",
         "enable": true
       },
       {
@@ -297,49 +388,9 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_ddys",
-        "name": "🔰多多丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_fenglin",
-        "name": "🔰枫林丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_fengye",
-        "name": "🔰枫叶丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_guazi",
-        "name": "🔰瓜子丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_duboku",
-        "name": "🔰独播丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_jieyingshi",
-        "name": "🔰神界丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_jinpai",
-        "name": "🔰金牌丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_jianpian",
-        "name": "🔰剑锋丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_qkys",
         "name": "🔰趣看丨影视",
-        "enable": true
+        "enable": false
       },
       {
         "key": "nodejs_daquan",
@@ -352,8 +403,8 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_chanming",
-        "name": "🔰蝉鸣丨影视",
+        "key": "nodejs_daishu",
+        "name": "🔰袋鼠丨影视",
         "enable": true
       },
       {
@@ -364,11 +415,6 @@ var index_config_default = {
       {
         "key": "nodejs_moxiaoying",
         "name": "🔰小影丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_qimaoyingshi",
-        "name": "🔰七猫丨影视",
         "enable": true
       },
       {
@@ -387,11 +433,6 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_zgtv",
-        "name": "🔰追光丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_jumi",
         "name": "🔰剧迷丨影视",
         "enable": true
@@ -404,11 +445,6 @@ var index_config_default = {
       {
         "key": "nodejs_tangdou",
         "name": "🔰糖豆丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_ylys",
-        "name": "🔰永乐丨影视",
         "enable": true
       },
       {
@@ -437,11 +473,6 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_yzkdm",
-        "name": "🔰樱空丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_xifan",
         "name": "🔰稀饭丨影视",
         "enable": true
@@ -457,8 +488,8 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_qingcheng",
-        "name": "🔰青橙丨影视",
+        "key": "nodejs_hongguo",
+        "name": "🔰红果丨影视",
         "enable": true
       },
       {
@@ -467,8 +498,8 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_niuniu",
-        "name": "🔰牛牛丨影视",
+        "key": "nodejs_hongdou",
+        "name": "🔰红豆丨影视",
         "enable": true
       },
       {
@@ -480,11 +511,6 @@ var index_config_default = {
         "key": "nodejs_duanju",
         "name": "🔰短剧丨影视",
         "enable": true
-      },
-      {
-        "key": "nodejs_appys",
-        "name": "🔰美剧丨影视",
-        "enable": false
       },
       {
         "key": "nodejs_yangshi",
@@ -509,11 +535,6 @@ var index_config_default = {
       {
         "key": "nodejs_blzb",
         "name": "🔰哔哩丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_boo",
-        "name": "🔰童趣丨影视",
         "enable": true
       },
       {
@@ -552,16 +573,6 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_jianghu",
-        "name": "🔰江湖丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_djgem",
-        "name": "🔰劲爆丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_wyy",
         "name": "🔰网易丨影视",
         "enable": true
@@ -579,16 +590,6 @@ var index_config_default = {
       {
         "key": "nodejs_lyhxcx",
         "name": "🔰梨园丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_syjc",
-        "name": "🔰夜魅丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_cgzx",
-        "name": "🔰热瓜丨影视",
         "enable": true
       },
       {
@@ -612,11 +613,6 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_jiuyao",
-        "name": "🔰久妖丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_qiqi",
         "name": "🔰奇奇丨影视",
         "enable": true
@@ -637,28 +633,13 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_liuri",
-        "name": "🔰路意丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_sisi",
         "name": "🔰思思丨影视",
         "enable": true
       },
       {
-        "key": "nodejs_quanse",
-        "name": "🔰权色丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_shaonv",
         "name": "🔰少女丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_xingba",
-        "name": "🔰杏吧丨影视",
         "enable": true
       },
       {
@@ -707,11 +688,6 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_chunmeng",
-        "name": "🔰春梦丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_xiaoyi",
         "name": "🔰小姨丨影视",
         "enable": true
@@ -719,16 +695,6 @@ var index_config_default = {
       {
         "key": "nodejs_luandou",
         "name": "🔰乱斗丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_hqg",
-        "name": "🔰环球丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_gaokao",
-        "name": "🔰高考丨影视",
         "enable": true
       },
       {
@@ -747,16 +713,6 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_leyuan",
-        "name": "🔰乐园丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_baihetv",
-        "name": "🔰百合丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_dingxiang",
         "name": "🔰定香丨影视",
         "enable": true
@@ -772,16 +728,6 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_jyzj",
-        "name": "🔰争敬丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_sjry",
-        "name": "🔰人衣丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_shunvh",
         "name": "🔰熟女丨影视",
         "enable": true
@@ -794,11 +740,6 @@ var index_config_default = {
       {
         "key": "nodejs_netfapx",
         "name": "🔰美洲丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_sanliusp",
-        "name": "🔰三流丨影视",
         "enable": true
       },
       {
@@ -827,8 +768,118 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_shushu",
-        "name": "🔰叔叔丨影视",
+        "key": "nodejs_mitao",
+        "name": "🔰蜜桃丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_shuimei",
+        "name": "🔰水妹丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_jiuyuhua",
+        "name": "🔰酒花丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_xindong",
+        "name": "🔰心动丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_xianchang",
+        "name": "🔰现场丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_jiuse",
+        "name": "🔰久色丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_xhy",
+        "name": "🔰香花丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_huaqianse",
+        "name": "🔰千色丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_youyou",
+        "name": "🔰悠悠丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_lusi",
+        "name": "🔰露思丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_tianxia",
+        "name": "🔰天下丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_shentong",
+        "name": "🔰神通丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_xieyu",
+        "name": "🔰谢欲丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_xiaohun",
+        "name": "🔰销魂丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_rjsq",
+        "name": "🔰日久丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_jiuheyi",
+        "name": "🔰九趣丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_jianhuangshi",
+        "name": "🔰鉴黄丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_caocao",
+        "name": "🔰草草丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_yiren",
+        "name": "🔰伊人丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_weimei",
+        "name": "🔰唯美丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_youguan",
+        "name": "🔰油管丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_sejie",
+        "name": "🔰色界丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_xiaomalache",
+        "name": "🔰小马丨影视",
         "enable": true
       },
       {
@@ -842,28 +893,13 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_qingxin",
-        "name": "🔰清新丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_tunjing",
-        "name": "🔰吞金丨影视",
+        "key": "nodejs_shushu",
+        "name": "🔰叔叔丨影视",
         "enable": true
       },
       {
         "key": "nodejs_xuniang",
         "name": "🔰徐娘丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_yhyuan",
-        "name": "🔰怡红丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_wybl",
-        "name": "🔰爆料丨影视",
         "enable": true
       },
       {
@@ -907,17 +943,17 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_vhub",
-        "name": "🔰欧美丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_xhamster",
         "name": "🔰洋马丨影视",
         "enable": true
       },
       {
         "key": "nodejs_MissAV",
+        "name": "🔰名星丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_MissAV2",
         "name": "🔰明星丨影视",
         "enable": true
       },
@@ -937,18 +973,8 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_one",
-        "name": "🔰依格丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_hubff",
         "name": "🔰浩博丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_hongshu",
-        "name": "🔰红薯丨影视",
         "enable": true
       },
       {
@@ -958,22 +984,17 @@ var index_config_default = {
       },
       {
         "key": "nodejs_crdj91",
-        "name": "🔰橙人丨影视",
+        "name": "🔰橙短丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_duanju57",
+        "name": "🔰吃瓜丨影视",
         "enable": true
       },
       {
         "key": "nodejs_kuangbiao",
         "name": "🔰狂飙丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_acfan",
-        "name": "🔰皇漫丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_xhs",
-        "name": "🔰皇书丨影视",
         "enable": true
       },
       {
@@ -989,11 +1010,6 @@ var index_config_default = {
       {
         "key": "nodejs_live",
         "name": "🔰电视丨影视",
-        "enable": true
-      },
-      {
-        "key": "nodejs_xiafan",
-        "name": "🔰轮播丨影视",
         "enable": true
       },
       {
@@ -1074,9 +1090,10 @@ var index_config_default = {
   },
   danmu: {
     urls: [
-      { address: "https://dm11111.ccwu.cc/87654321", name: "弹幕接口1" },
-      { address: "https://dm22222.ccwu.cc/87654321", name: "弹幕接口2" },
-      { address: "https://dm33333.ccwu.cc/87654321", name: "弹幕接口3" }
+      { address: "https://dm55555.ccwu.cc/87654321", name: "弹幕接口1" },
+      { address: "https://dm66666.ccwu.cc/87654321", name: "弹幕接口2" },
+      { address: "https://dm88888.ccwu.cc/87654321", name: "弹幕接口3" },
+      { address: "https://dm99999.ccwu.cc/87654321", name: "弹幕接口5" }
     ],
     autoPush: false
   },
@@ -1095,7 +1112,7 @@ var index_config_default = {
     url: [
       {
         name: "电视",
-        url: "https://d.kstore.dev/download/12849/iptv/iptv.txt"
+        url: "https://dl.kstore.dev/download/12849/iptv/iptv.txt"
       },
       {
         name: "",
@@ -1110,13 +1127,6 @@ var index_config_default = {
         url: ""
       }
     ]
-  },
-  appys: {
-    ttmja: [{
-      name: "天天美剧",
-      url: "https://www.ttmja.com/api.php/app/",
-      search: true
-    }]
   },
   m3u8cj: {
     tiantang: [{
