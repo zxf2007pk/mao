@@ -283,11 +283,6 @@ var index_config_default = {
         "enable": true
       },
       {
-        "key": "nodejs_fengye",
-        "name": "🔰枫叶丨影视",
-        "enable": true
-      },
-      {
         "key": "nodejs_nangua",
         "name": "🔰南瓜丨影视",
         "enable": true
