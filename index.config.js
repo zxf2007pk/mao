@@ -293,6 +293,11 @@ var index_config_default = {
         "enable": true
       },
       {
+        "key": "nodejs_nongmin",
+        "name": "🔰农民丨影视",
+        "enable": true
+      },
+      {
         "key": "nodejs_keke",
         "name": "🔰可可丨影视",
         "enable": true
@@ -300,6 +305,11 @@ var index_config_default = {
       {
         "key": "nodejs_duboku",
         "name": "🔰独播丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_feikuai",
+        "name": "🔰飞快丨影视",
         "enable": true
       },
       {
@@ -910,6 +920,21 @@ var index_config_default = {
       {
         "key": "nodejs_madou",
         "name": "🔰麻豆丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_dasai",
+        "name": "🔰大赛丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_jav91",
+        "name": "🔰久妖丨影视",
+        "enable": true
+      },
+      {
+        "key": "nodejs_mugua",
+        "name": "🔰木瓜丨影视",
         "enable": true
       },
       {
